@@ -1,7 +1,7 @@
 # Pinned sibling-repo commits, read by iso-build-scripts/fetch-sources.sh.
 # Updated by .github/workflows/track-subsystems.yml when a repo pushes, or by
 # fetch-sources.sh --update-lock.
-Project-JARVIS=bb6d664514d963fc717820f17c7f676de210b7be
+Project-JARVIS=8b489697598301746ef4b46e4d4b48091236ac16
 dmcp=2a37f246c1230b18bceab1c844b52bdd2da2eda9
 dispatch=209a7f2a44027b77dba4cd79092cda9e2789016b
 linux-jarvisos=da442068622128cdb8d4c09de5b4bfc67ed6134d
